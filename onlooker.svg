@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="328" viewBox="0 0 960 328" fill="none">
+  <title>Onlooker keeps Tumbler facing the ball</title>
+  <desc>Three snapshots from above. The driver moves the robot to the right while the camera turns from right to straight ahead to left, following the same ball.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" y="4">
+      <path d="M32 0H0V32" stroke="#393a3c"/>
+    </pattern>
+    <radialGradient id="fuel" cx=".33" cy=".26" r=".75">
+      <stop stop-color="#fff6b2"/>
+      <stop offset=".52" stop-color="#ffd13e"/>
+      <stop offset="1" stop-color="#e4970c"/>
+    </radialGradient>
+    <g id="wheel">
+      <circle r="15" fill="#141517" stroke="#999894" stroke-width="2"/>
+      <rect x="-15" y="-8" width="30" height="16" rx="4" fill="#f1eee7"/>
+      <path d="M-8 -6V6M0 -6V6M8 -6V6" stroke="#5e5e5d" stroke-width="3"/>
+    </g>
+    <g id="chassis" stroke-width="2" stroke-linejoin="round">
+      <rect x="-49" y="-49" width="98" height="98" rx="8" fill="#28292b" stroke="#f5f3eb" stroke-width="3"/>
+      <rect x="-42" y="-42" width="84" height="84" rx="5" stroke="#8a8a87"/>
+      <path d="M-38 -38L38 38M38 -38L-38 38" stroke="#565757" stroke-width="5"/>
+      <rect x="-19" y="-19" width="38" height="38" rx="5" stroke="#a4a39f" fill="#1a1b1d"/>
+      <path d="M0 -13L11 11 0 6 -11 11Z" fill="#faf8f2"/>
+      <text x="0" y="39" fill="#f7f6f1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="bold">694</text>
+      <rect x="-18" y="-55" width="36" height="15" rx="4" fill="#ff6744" stroke="#ffac8d"/>
+      <circle cy="-48" r="5" fill="#251f1e" stroke="#ffcca9"/>
+    </g>
+  </defs>
+  <rect width="960" height="328" rx="16" fill="#161719"/>
+  <rect width="960" height="328" rx="16" fill="url(#grid)"/>
+  <!-- Each camera axis passes through the same target at (480,48). -->
+  <path d="M166 199L480 24V72ZM794 199L480 24V72ZM480 199L456 48H504Z" fill="#ff7655" fill-opacity=".1"/>
+  <path d="M166 199L480 48V199M480 48L794 199" stroke="#ff8865" stroke-dasharray="7 8" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="480" cy="48" r="18" fill="url(#fuel)"/>
+  <path d="M453 37V25H465M495 25H507V37M507 59V71H495M465 71H453V59" stroke="#ff896a" stroke-width="3"/>
+  <!-- The chassis travels right at unit speed while facing the ball.
+       Each wheel follows its local velocity (1 - omega * y, omega * x). -->
+  <g transform="translate(166 199) rotate(64.32)">
+    <use xlink:href="#chassis"/>
+    <use xlink:href="#wheel" x="-38" y="-38" transform="rotate(-65.67 -38 -38)"/>
+    <use xlink:href="#wheel" x="38" y="-38" transform="rotate(-67.85 38 -38)"/>
+    <use xlink:href="#wheel" x="-38" y="38" transform="rotate(-60.63 -38 38)"/>
+    <use xlink:href="#wheel" x="38" y="38" transform="rotate(-63.13 38 38)"/>
+  </g>
+  <g transform="translate(480 199) rotate(0.00)">
+    <use xlink:href="#chassis"/>
+    <use xlink:href="#wheel" x="-38" y="-38" transform="rotate(18.59 -38 -38)"/>
+    <use xlink:href="#wheel" x="38" y="-38" transform="rotate(-18.59 38 -38)"/>
+    <use xlink:href="#wheel" x="-38" y="38" transform="rotate(11.37 -38 38)"/>
+    <use xlink:href="#wheel" x="38" y="38" transform="rotate(-11.37 38 38)"/>
+  </g>
+  <g transform="translate(794 199) rotate(-64.32)">
+    <use xlink:href="#chassis"/>
+    <use xlink:href="#wheel" x="-38" y="-38" transform="rotate(67.85 -38 -38)"/>
+    <use xlink:href="#wheel" x="38" y="-38" transform="rotate(65.67 38 -38)"/>
+    <use xlink:href="#wheel" x="-38" y="38" transform="rotate(63.13 -38 38)"/>
+    <use xlink:href="#wheel" x="38" y="38" transform="rotate(60.63 38 38)"/>
+  </g>
+  <g stroke="#f7f6f1" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M264 199H392L380 187M392 199L380 211M568 199H696L684 187M696 199L684 211"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="bold">
+    <text x="55" y="57" fill="#ff9878">Onlooker aims</text>
+    <text x="480" y="302" fill="#f7f6f1" text-anchor="middle">Driver moves right</text>
+  </g>
+</svg>

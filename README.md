@@ -1,20 +1,21 @@
 # Hi, I’m Daniel Manita 👋
 
-I’m the [2027 VP of Software Engineering](https://stuypulse.com/about/leadership/#:~:text=Daniel%20Manita) for **StuyPulse, FRC Team 694**. I use Java and WPILib to write control loops, process camera data, and plan autonomous routes.
+I program [competition robots](https://danx3mer.github.io/robots/) for **StuyPulse, FRC Team 694**, where I’m the [2027 VP of Software Engineering](https://stuypulse.com/about/leadership/#:~:text=Daniel%20Manita).
 
-**[Explore my portfolio and try the robot demos →](https://danx3mer.github.io/)**
+## Onlooker
 
-## One turn on TribecBot
+Drive sideways past a ball and try to keep it centered in your camera. Even if the ball stays still, you have to keep turning.
 
-[TribecBot](https://github.com/StuyPulse/Tribecbot) can follow a path perfectly and still miss a ball. The dotted line tracks the center of the robot. The intake sticks out in front, so it swings through a different arc.
+[![As Tumbler moves right, Onlooker turns the robot left to keep its camera pointed at the same ball.](onlooker.svg)](https://danx3mer.github.io/robots/onlooker/)
 
-[![Three positions on TribecBot’s first turn. The orange intake swings ahead of the robot’s center to collect the yellow balls.](tribecbot.svg)](https://github.com/StuyPulse/Tribecbot/commit/d9e7a800d51d6136f334f435dd25cfd9de54c245)
+I wrote [Onlooker’s target lock](https://github.com/StuyPulse/Onlooker/blob/813b23343410c456b8a62cb34932ac45fb6cf349/src/main/java/com/stuypulse/robot/commands/swerve/SwerveDriveLocked.java#L92-L112) in Java for Tumbler, our swerve test robot. While you drive with the left stick, Onlooker uses the latest camera reading to keep the ball centered. Move the right stick and you take over the turn.
 
-For our first autonomous pickup at Chezy, I [reshaped the turn in PathPlanner](https://github.com/StuyPulse/Tribecbot/commit/d9e7a800d51d6136f334f435dd25cfd9de54c245) so the roller would sweep through the pile of balls.
+**[Drag the target in the demo →](https://danx3mer.github.io/robots/onlooker/)**
 
-## Other projects
+## Which ball?
 
-- **[Double-jointed arm](https://github.com/StuyPulse/Offseason-Robot-2025/commit/5ceb844d9b050d12987975e47fdd111b2fbe0b28)** — Moving the elbow changes the load on the shoulder. I wrote separate PID controllers for the two joints and logged their corrections to tune the arm.
-- **[Onlooker](https://github.com/StuyPulse/Onlooker/pull/3)** — I used camera feedback to keep our test robot facing a target while the driver moved sideways.
-- **[EVAde](https://github.com/EVAde-health/EVAde/pull/1)** — I built the voice journal for our NASA Space Apps Challenge prototype. Astronauts could check in by phone or through a browser.
-- **[vmcc](https://github.com/Danx3mer/vmcc)** — I wrote a tiny C compiler in C++. Give it `int main() { return 95; }` and it emits `movl $95, %eax` and `ret`.
+For [EVAde](https://github.com/EVAde-health/EVAde/pull/1), our NASA Space Apps prototype, I built a voice journal for astronauts. Now imagine three balls in front of Tumbler. I tell it, *“Face the ball closest to the wall.”*
+
+Onlooker knows how to turn. How could it tell which ball I meant? That’s what I’d like to explore through [vision-language-action research](https://danx3mer.github.io/research/).
+
+[Portfolio](https://danx3mer.github.io/) · [CV](https://danx3mer.github.io/cv/) · [Get in touch](https://danx3mer.github.io/contact/)
