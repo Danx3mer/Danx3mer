@@ -1,64 +1,20 @@
-👋 Hi, I’m Daniel
+# Hi, I’m Daniel Manita 👋
 
-[![DanTheMan95's GitHub stats](https://github-readme-stats.vercel.app/api?username=Danx3mer&count_private=true&show_icons=true&theme=react)](https://github.com/Danx3mer)
+I’m the [2027 VP of Software Engineering](https://stuypulse.com/about/leadership/#:~:text=Daniel%20Manita) for **StuyPulse, FRC Team 694**. I use Java and WPILib to write control loops, process camera data, and plan autonomous routes.
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Danx3mer&theme=react)](https://github.com/Danx3mer)
+**[Explore my portfolio and try the robot demos →](https://danx3mer.github.io/)**
 
-# My tech stack
-## Languages
-<div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/java.png" alt="Java" title="Java"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/kotlin.png" alt="Kotlin" title="Kotlin"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/c++.png" alt="C++" title="C++"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/python.png" alt="Python" title="Python"/></code>
-</div>
+## One turn on TribecBot
 
-## VCS
-<div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/git.png" alt="Git" title="Git"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/github.png" alt="GitHub" title="GitHub"/></code>
-</div>
+[TribecBot](https://github.com/StuyPulse/Tribecbot) can follow a path perfectly and still miss a ball. The dotted line tracks the center of the robot. The intake sticks out in front, so it swings through a different arc.
 
-## IDEs
-<div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/vim.png" alt="Vim" title="Vim"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/neovim.png" alt="Neovim" title="Neovim"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/android_studio.png" alt="Android Studio" title="Android Studio"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/visual_studio_code.png" alt="Visual Studio Code" title="Visual Studio Code"/></code>
+[![Three positions on TribecBot’s first turn. The orange intake swings ahead of the robot’s center to collect the yellow balls.](tribecbot.svg)](https://github.com/StuyPulse/Tribecbot/commit/d9e7a800d51d6136f334f435dd25cfd9de54c245)
 
-</div>
+For our first autonomous pickup at Chezy, I [reshaped the turn in PathPlanner](https://github.com/StuyPulse/Tribecbot/commit/d9e7a800d51d6136f334f435dd25cfd9de54c245) so the roller would sweep through the pile of balls.
 
-## Web
-<div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/html.png" alt="HTML" title="HTML"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/css.png" alt="CSS" title="CSS"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/supabase.png" alt="Supabase" title="Supabase"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/javascript.png" alt="JavaScript" title="JavaScript"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/react.png" alt="React" title="React"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/vite.png" alt="Vite" title="Vite"/></code>
-</div>
+## Other projects
 
-## Operating Systems
-<div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/windows.png" alt="Ubuntu" title="Windows"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ubuntu.png" alt="Ubuntu" title="Ubuntu"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/fedora.png" alt="fedora" title="fedora"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/android.png" alt="Android" title="Android"/></code>
-</div>
-
-## Terminal-specific
-<div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/bash.png" alt="bash" title="bash"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/npm.png" alt="npm" title="npm"/></code>
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/ssh.png" alt="SSH" title="SSH"/></code>
-</div>
-
-## Data analysis
-<div align="center">
-	<code><img width="50" src="https://raw.githubusercontent.com/marwin1991/profile-technology-icons/refs/heads/main/icons/numpy.png" alt="NumPy" title="NumPy"/></code>
-</div>
-
-<!---
-Danx3mer/Danx3mer is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+- **[Double-jointed arm](https://github.com/StuyPulse/Offseason-Robot-2025/commit/5ceb844d9b050d12987975e47fdd111b2fbe0b28)** — Moving the elbow changes the load on the shoulder. I wrote separate PID controllers for the two joints and logged their corrections to tune the arm.
+- **[Onlooker](https://github.com/StuyPulse/Onlooker/pull/3)** — I used camera feedback to keep our test robot facing a target while the driver moved sideways.
+- **[EVAde](https://github.com/EVAde-health/EVAde/pull/1)** — I built the voice journal for our NASA Space Apps Challenge prototype. Astronauts could check in by phone or through a browser.
+- **[vmcc](https://github.com/Danx3mer/vmcc)** — I wrote a tiny C compiler in C++. Give it `int main() { return 95; }` and it emits `movl $95, %eax` and `ret`.

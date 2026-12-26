@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="326" viewBox="0 0 960 326" fill="none">
+  <title>TribecBot’s first turn at Chezy</title>
+  <desc>Three positions on the planned path. The robot turns clockwise, bringing the orange intake across the yellow game pieces.</desc>
+  <!-- StuyPulse/Tribecbot at d9e7a80, Left Chezy Abrupt Score To Hub.path.
+       145 px/m, field rotated 16 degrees. Poses at waypoint positions 0, 1.16 and 1.76.
+       Headings interpolated between rotation targets. Dimensions from pathplanner/settings.json. -->
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse" x="16" y="3">
+      <path d="M32 0H0V32" stroke="#343638" stroke-width="1"/>
+      <circle r="1.7" fill="#555658"/>
+    </pattern>
+    <g id="module">
+      <rect x="-16" y="-9" width="32" height="18" rx="5" fill="#141516" stroke="#c5c3bd" stroke-width="2"/>
+      <path d="M-8 -5V5M0 -5V5M8 -5V5" stroke="#686866" stroke-width="3"/>
+    </g>
+    <g id="robot" stroke-linejoin="round">
+      <rect x="-55" y="-71" width="110" height="142" rx="10" fill="#222325" stroke="#f7f6f1" stroke-width="3"/>
+      <rect x="-46" y="-62" width="92" height="124" rx="5" stroke="#888783" stroke-width="2"/>
+      <path d="M-33 -48L33 48M33 -48L-33 48" stroke="#565755" stroke-width="3"/>
+      <use xlink:href="#module" x="-33" y="-48"/>
+      <use xlink:href="#module" x="33" y="-48"/>
+      <use xlink:href="#module" x="-33" y="48"/>
+      <use xlink:href="#module" x="33" y="48"/>
+      <text x="0" y="54" fill="#f7f6f1" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold">694</text>
+      <circle r="23" stroke="#deddd7" stroke-width="2" fill="#18191b"/>
+      <circle r="6" fill="#faf8f2"/>
+      <path d="M32 -7L42 0L32 7" stroke="#faf8f2" stroke-width="3"/>
+      <path d="M56 -57H77M56 57H77M56 -32L77 -47M56 32L77 47" stroke="#e7b6a6" stroke-width="4"/>
+      <rect x="72" y="-70" width="11" height="140" rx="4" fill="#ff6945" stroke="#ffb196" stroke-width="2"/>
+      <path d="M72 -52H83M72 -26H83M72 0H83M72 26H83M72 52H83" stroke="#a03625" stroke-width="3"/>
+    </g>
+    <g id="fuel">
+      <circle r="10.8" fill="#ffc53c" stroke="#ffe38b" stroke-width="1.5"/>
+      <path d="M-6 0Q-5 -6 1 -6" stroke="#fff4c0" stroke-width="2.5" stroke-linecap="round"/>
+    </g>
+  </defs>
+  <rect width="960" height="326" rx="16" fill="#161719"/>
+  <rect width="960" height="326" rx="16" fill="url(#grid)"/>
+  <g transform="translate(110 187) rotate(-16) scale(145)">
+    <path d="M0 0C1.031 0 1.053724 0 2.032 0C2.632 0 4.455 1.075 4.455 1.7"
+          stroke="#f7f6f1" stroke-width=".023" stroke-dasharray=".05 .066" stroke-linecap="round"/>
+  </g>
+  <use xlink:href="#robot" transform="translate(110 187) rotate(-16)" opacity=".55"/>
+  <use xlink:href="#robot" transform="translate(447.77 101.66) rotate(-1.95)" opacity=".81"/>
+  <use xlink:href="#robot" transform="translate(740.61 186.18) rotate(40.62)"/>
+  <use xlink:href="#fuel" x="796" y="275"/>
+  <use xlink:href="#fuel" x="821" y="263"/>
+  <use xlink:href="#fuel" x="839" y="239"/>
+  <use xlink:href="#fuel" x="856" y="219"/>
+  <use xlink:href="#fuel" x="864" y="253"/>
+  <use xlink:href="#fuel" x="841" y="280"/>
+  <use xlink:href="#fuel" x="885" y="234"/>
+  <use xlink:href="#fuel" x="819" y="294"/>
+  <g stroke-width="2" stroke-linejoin="round">
+    <path d="M318 219V190L284 137" stroke="#c7c7bf"/>
+    <circle cx="284" cy="137" r="5" fill="#faf8f2"/>
+    <path d="M556 219V196L529 154" stroke="#ff8867"/>
+    <circle cx="529" cy="154" r="5" fill="#ff9578"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="29" font-weight="bold" text-anchor="middle">
+    <text x="318" y="253" fill="#f7f6f1">Robot’s path</text>
+    <text x="556" y="253" fill="#ff896d">Intake roller</text>
+  </g>
+</svg>
