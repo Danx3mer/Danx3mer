@@ -1,6 +1,8 @@
 # Hi, I’m Daniel Manita 👋
 
-I joined **StuyPulse (FRC Team 694)** in 2024. Since then, the team has merged [29 of my pull requests across seven repositories](https://github.com/search?q=org%3AStuyPulse+author%3ADanx3mer+is%3Apr+is%3Amerged+merged%3A%3C%3D2026-12-25&type=pullrequests). As [2027 VP of Software Engineering](https://stuypulse.com/about/leadership/#:~:text=Daniel%20Manita), I help newer programmers write autonomous routines for [our robots](https://danx3mer.github.io/robots/).
+I joined **StuyPulse (FRC Team 694)** in 2024. Since then, the team has merged [29 of my pull requests across seven repositories](https://github.com/search?q=org%3AStuyPulse+author%3ADanx3mer+is%3Apr+is%3Amerged+merged%3A%3C%3D2026-12-25&type=pullrequests).
+
+As [2027 VP of Software Engineering](https://stuypulse.com/about/leadership/#:~:text=Daniel%20Manita), I lead our team’s research into reusable robot software templates like [Zixi](https://github.com/StuyPulse/Zixi), AdvantageKit, SystemCore, and computer vision. I also help newer programmers write autonomous routines for [our robots](https://danx3mer.github.io/robots/).
 
 ## Onlooker
 
