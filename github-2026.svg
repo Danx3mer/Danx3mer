@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="264" viewBox="0 0 960 264" font-family="Arial, Helvetica, sans-serif">
+  <title>Daniel Manita’s 2026 Git Wrapped snapshot, December 25</title>
+  <desc>1,028 commits, an 11-day streak, 18 stars, and a top 2% ranking in Git Wrapped. November was the busiest month and Wednesday was the busiest day. Java 63%, TypeScript 15%, JavaScript 13%, Python 6%, CSS 3%.</desc>
+  <rect width="960" height="264" rx="16" fill="#161719"/>
+  <path d="M240 31V109M480 31V109M720 31V109" stroke="#434446" stroke-width="2"/>
+  <g text-anchor="middle">
+    <g font-weight="bold" font-size="48" fill="#f7f6f1">
+      <text x="120" y="69">1,028</text>
+      <text x="360" y="69">11 days</text>
+      <text x="600" y="69">18</text>
+      <text x="840" y="69" fill="#ff9878">Top 2%</text>
+    </g>
+    <g font-size="25" fill="#d5d4d0">
+      <text x="120" y="105">Commits</text>
+      <text x="360" y="105">Streak</text>
+      <text x="600" y="105">Stars</text>
+      <text x="840" y="105">Git Wrapped</text>
+    </g>
+  </g>
+  <!-- One unit per percentage point over 888 px. -->
+  <g transform="translate(36 141) scale(8.88 1)">
+    <rect width="63" height="16" fill="#d7fc43"/>
+    <rect x="63" width="15" height="16" fill="#ff56a6"/>
+    <rect x="78" width="13" height="16" fill="#c8b3ff"/>
+    <rect x="91" width="6" height="16" fill="#ff832f"/>
+    <rect x="97" width="3" height="16" fill="#6483ff"/>
+  </g>
+  <g font-size="24" font-weight="bold" fill="#f7f6f1">
+    <circle cx="45" cy="194" r="9" fill="#d7fc43"/>
+    <text x="64" y="203">Java 63%</text>
+    <circle cx="200" cy="194" r="9" fill="#ff56a6"/>
+    <text x="219" y="203">TypeScript 15%</text>
+    <circle cx="423" cy="194" r="9" fill="#c8b3ff"/>
+    <text x="442" y="203">JavaScript 13%</text>
+    <circle cx="646" cy="194" r="9" fill="#ff832f"/>
+    <text x="665" y="203">Python 6%</text>
+    <circle cx="811" cy="194" r="9" fill="#6483ff"/>
+    <text x="830" y="203">CSS 3%</text>
+  </g>
+  <text x="480" y="242" font-size="22" text-anchor="middle" fill="#bcbdbf">Most active in November and on Wednesdays</text>
+</svg>
